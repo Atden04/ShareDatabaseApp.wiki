@@ -16,10 +16,12 @@ Milestone : have a final sheet which will sum up all of the data.
 
 Milestone : be able to create new files within the app for different accounts.
 
-The first 4 milestones will create a working app that can be used to replace my spreadsheets.
+The first milestones will create a working app that can be used to replace my spreadsheets.
 
 Milestone : add verification to inputs and warnings to improve overall useability.
 
 Milestone : add encryption to files. can be simple at first.
+
+Milestone : add option to separate the dividends so parts of a dividend will be added to the amount of shares held in the financial year.
 
 
